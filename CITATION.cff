@@ -7,13 +7,14 @@ authors:
     family-names: Sokolovsky
     alias: heydamir
     website: "https://heydamir.design"
-repository-code: "https://github.com/heydamir/unslop"
+repository-code: "https://github.com/AamirrH/unslop-codex"
 url: "https://heydamir.design/unslop"
 license: CC-BY-4.0
-abstract: "A Claude skill that turns vibecoded, AI-looking UI into a designed interface, from the creator of the Unslopping series on X."
+abstract: "A Codex adaptation of Damir Sokolovsky's Unslop skill for auditing and polishing AI-looking interfaces. The original is at https://github.com/heydamir/unslop."
 keywords:
   - design
   - ui
+  - codex
   - claude
   - skill
   - unslop
