@@ -1,4 +1,11 @@
 .claude/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+npm-debug.log*
 runs/
 .DS_Store
 .story-frames/
